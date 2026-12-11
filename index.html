@@ -23,8 +23,8 @@ a{text-decoration:none;color:inherit;}
 .lang-btn{background:rgba(190,190,190,0.1);border:1px solid rgba(190,190,190,0.3);color:var(--blue);padding:7px 16px;border-radius:6px;font-weight:700;font-size:.85rem;cursor:pointer;transition:all .2s;}
 nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:14px 5%;background:rgba(20,20,20,0.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(190,190,190,0.12);}
 .nav-logo{display:flex;align-items:center;gap:10px;}
-.nav-logo-text{font-family:'Poppins',sans-serif;font-weight:900;font-size:1.3rem;letter-spacing:3px;}
-.nav-logo-text span{color:#963b55;}
+.nav-logo-text{font-family:'Poppins',sans-serif;font-weight:900;font-size:1.5rem;letter-spacing:3px;}
+.nav-logo-text span{color:#c0c0c0;}
 .nav-links{display:flex;gap:24px;font-size:.86rem;font-weight:500;color:var(--muted);}
 .nav-links a:hover{color:var(--blue);}
 .nav-right{display:flex;align-items:center;gap:12px;}
@@ -129,8 +129,8 @@ body.ar .calc-btn-new{font-family:'Noto Kufi Arabic',sans-serif;}
 .motivation-new{background:rgba(190,190,190,0.06);border-radius:12px;padding:18px;text-align:center;font-size:.9rem;line-height:1.7;color:rgba(255,255,255,0.85);margin:14px 0;}
 .motivation-new strong{color:#ededed;}
 .calc-cta-row{display:flex;gap:12px;flex-wrap:wrap;}
-.btn-wa{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;background:#25D366;color:#fff;border:none;border-radius:8px;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;text-decoration:none;}
-.btn-wa:hover{background:#1ebe5d;transform:translateY(-2px);}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;background:#454545;color:#fff;border:none;border-radius:8px;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s;text-decoration:none;}
+.btn-wa:hover{background:#626262;transform:translateY(-2px);}
 .btn-full{background:linear-gradient(135deg,var(--blue),var(--teal));color:#141414;padding:13px 24px;border-radius:8px;font-weight:700;font-size:.9rem;border:none;cursor:pointer;transition:.2s;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
 .btn-full:hover{opacity:.9;transform:translateY(-2px);}
 .solution{background:var(--navy);}
@@ -180,16 +180,6 @@ body.ar .ind-card h3{font-family:'Noto Kufi Arabic',sans-serif;}
 .why-item h3{font-family:'Poppins',sans-serif;font-weight:700;font-size:.9rem;margin-bottom:4px;}
 body.ar .why-item h3{font-family:'Noto Kufi Arabic',sans-serif;}
 .why-item p{font-size:.8rem;color:var(--muted);line-height:1.5;}
-.founder{background:#101010;}
-.founder-grid{display:grid;grid-template-columns:1fr 1.8fr;gap:52px;align-items:center;}
-.founder-img-wrap{position:relative;}
-.founder-img-wrap img{width:100%;border-radius:18px;object-fit:cover;max-height:460px;object-position:top;border:2px solid rgba(190,190,190,0.18);box-shadow:0 0 36px rgba(190,190,190,0.1);}
-.founder-badge{position:absolute;bottom:16px;left:16px;background:rgba(20,20,20,0.9);border:1px solid rgba(190,190,190,0.28);border-radius:10px;padding:10px 14px;backdrop-filter:blur(8px);}
-body.ar .founder-badge{left:auto;right:16px;}
-.founder-badge h4{font-family:'Poppins',sans-serif;font-weight:700;font-size:.88rem;}
-.founder-badge p{font-size:.72rem;color:var(--blue);margin-top:2px;}
-.founder-name{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,var(--blue),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:800;font-size:1.2rem;margin-bottom:14px;}
-.founder-text p{font-size:.95rem;color:var(--muted);line-height:1.85;}
 .cta-banner{background:linear-gradient(135deg,#202020,#101010);border-top:1px solid rgba(190,190,190,0.18);border-bottom:1px solid rgba(190,190,190,0.18);text-align:center;padding:84px 5%;}
 .cta-banner p{color:var(--muted);font-size:.95rem;margin:0 auto 30px;max-width:440px;line-height:1.7;}
 .contact{background:#101010;}
@@ -273,7 +263,7 @@ footer{background:#090909;padding:30px 5%;display:flex;flex-direction:column;ali
 .copy{font-size:.72rem;color:rgba(255,255,255,0.22);text-align:center;}
 
 @media(max-width:900px){
-  .problem-layout,.solution-grid,.how-layout,.ind-layout,.founder-grid,.contact-layout{grid-template-columns:1fr;}
+  .problem-layout,.solution-grid,.how-layout,.ind-layout,.contact-layout{grid-template-columns:1fr;}
   .calc-grid,.form-row,.check-group{grid-template-columns:1fr;}
   .hero-counter{display:none;}
 }
@@ -287,13 +277,17 @@ footer{background:#090909;padding:30px 5%;display:flex;flex-direction:column;ali
   .calc-cta-row{flex-direction:column;}
   .lead-form{padding:20px 16px;}
 }
+
+/* Photo color treatment: neutral graphite, retaining natural skin tones. */
+img[alt="Agent"]{filter:saturate(.72) contrast(1.04);}
+img[alt="Before and After"],img[alt="Operations"],img[alt="Industries"]{filter:saturate(.28) contrast(1.06);}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="nav-logo">
-    <img src="https://res.cloudinary.com/ddepxpfqt/image/upload/v1774388131/Logo_without_background_urvyj4.png" style="height:38px;object-fit:contain;" alt="Alo CX"/>
+    <img src="https://res.cloudinary.com/ddepxpfqt/image/upload/v1774388131/Logo_without_background_urvyj4.png" style="height:48px;object-fit:contain;filter:grayscale(1) brightness(1.6);" alt="Alo CX"/>
     <div class="nav-logo-text">Alo-<span>cx</span></div>
   </div>
   <div class="nav-links">
@@ -613,23 +607,6 @@ footer{background:#090909;padding:30px 5%;display:flex;flex-direction:column;ali
   </div>
 </section>
 
-<!-- FOUNDER -->
-<section class="founder" id="founder">
-  <div class="founder-grid">
-    <div class="founder-img-wrap">
-      <img src="https://res.cloudinary.com/ddepxpfqt/image/upload/v1774029645/the_best_mhtxew.png" alt="Rola Dowiek"/>
-      <div class="founder-badge"><h4>Rola Dowiek</h4><p data-en="HR & Operations Professional" data-ar="متخصصة في الموارد البشرية والعمليات">HR & Operations Professional</p></div>
-    </div>
-    <div class="founder-text">
-      <div class="section-label" data-en="Leadership" data-ar="القيادة">Leadership</div>
-      <h2 data-en="Professional <em>Background</em>" data-ar="<em>الخبرة</em> المهنية">Professional <em>Background</em></h2>
-      <div class="founder-name">Rola Dowiek</div>
-      <p data-en="Rola Dowiek is a seasoned operations leader with extensive experience in management, organizational systems, and customer service development." data-ar="رولا دويك، قائدة عمليات متمرّسة تمتلك خبرة واسعة في الإدارة والأنظمة التنظيمية وتطوير خدمة العملاء.">Rola Dowiek is a seasoned operations leader with extensive experience in management, organizational systems, and customer service development.</p>
-      <p style="margin-top:12px" data-en="Her vision is to transform traditional call centers into proactive customer experience partners that help businesses capture every opportunity." data-ar="رؤيتها تحويل مراكز الاتصال التقليدية إلى شركاء استباقيين في تجربة العملاء يساعدون الشركات على اغتنام كل فرصة.">Her vision is to transform traditional call centers into proactive customer experience partners that help businesses capture every opportunity.</p>
-    </div>
-  </div>
-</section>
-
 <!-- CTA BANNER -->
 <section class="cta-banner">
   <div class="section-label" data-en="Get Started" data-ar="ابدأ الآن">Get Started</div>
@@ -739,8 +716,8 @@ footer{background:#090909;padding:30px 5%;display:flex;flex-direction:column;ali
 <!-- FOOTER -->
 <footer>
   <div style="display:flex;align-items:center;gap:10px;">
-    <img src="https://res.cloudinary.com/ddepxpfqt/image/upload/v1774388131/Logo_without_background_urvyj4.png" style="height:36px;object-fit:contain;" alt="Alo CX"/>
-    <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:1.1rem;letter-spacing:3px;">Alo-<span style="color:#ededed">cx</span></div>
+    <img src="https://res.cloudinary.com/ddepxpfqt/image/upload/v1774388131/Logo_without_background_urvyj4.png" style="height:44px;object-fit:contain;filter:grayscale(1) brightness(1.6);" alt="Alo CX"/>
+    <div style="font-family:'Poppins',sans-serif;font-weight:900;font-size:1.3rem;letter-spacing:3px;">Alo-<span style="color:#c0c0c0">cx</span></div>
   </div>
   <div class="footer-links">
     <a href="#problem" data-en="Problem" data-ar="المشكلة">Problem</a>
@@ -761,7 +738,7 @@ var Tawk_API=Tawk_API||{},Tawk_LoadStart=new Date();
 </script>
 
 <!-- WhatsApp Float -->
-<a href="https://wa.me/12137709287" target="_blank" style="position:fixed;bottom:90px;right:20px;z-index:999;background:#25D366;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform .2s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+<a href="https://wa.me/12137709287" target="_blank" style="position:fixed;bottom:90px;right:20px;z-index:999;background:#454545;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(163,163,163,0.35);transition:transform .2s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
 </a>
 
